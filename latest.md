@@ -1,6 +1,6 @@
 # Seguimiento: Nintendo Switch 2 Zelda 40.º aniversario
 
-Última comprobación: **2026-12-20 04:17 UTC**.
+Última comprobación: **2026-12-20 10:15 UTC**.
 
 | Tienda | Estado | Enlace |
 |---|---|---|
